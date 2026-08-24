@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi there, I'm Paulo 👋
 
-<!--
-**PEPSICOLa-8D/PEPSICOLa-8D** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Information Technology Student** specializing in Mobile & Web Applications with a strong focus on **Network Engineering, Systems Infrastructure, and Full-Stack Development**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 BS Information Technology at National University Mall of Asia
+- 🌐 Focused on **Network Engineering**, **IT Infrastructure**, and **Cloud Systems**
+- 🛠️ Currently building full-stack web platforms and configuring Cisco routing environments
+- 🏃‍♂️ Outside tech: I like to run, play sports, and mobile games!
+
+---
+
+### 💻 Tech Stack & Infrastructure Tools
+
+**Networking & Systems**
+- Cisco Routing Protocols & Packet Tracer
+- Network Diagnostics & Systems Administration
+
+**Frontend & Mobile**
+- React.js / Vite
+- Tailwind CSS
+- Flutter
+
+**Backend & Databases**
+- Python / Flask
+- MySQL
+- PostGreSQL
+- RESTful APIs
+
+**Version Control & Deployment**
+- Git & GitHub (Branching, PRs, Git Flow)
+- Vercel / GitHub Codespaces
+
+---
+
+### 📬 Connect with Me
+- **LinkedIn:** (https://www.linkedin.com/in/john-paulo-jovellanos-391219180/)
+- **Email:** jovellanos.johnpaulo@gmail.com
